@@ -20,3 +20,17 @@ License: MIT; original LICENSE and CREDITS included. 14 unchanged selected files
 - `119f295a2de019b5f702ef0fd687b9f6d13fa413` skills/image-generation/references/prompting.md
 - `1ac040204ffc9db389f348b502a3a8fc7ca8c22e` skills/image-generation/assets/image_prompts.example.json
 - `dc09b958a83a784f8a2e7dda6c74d523ffda16f5` skills/image-generation/scripts/cutout.py
+
+## CP02 — Sound design
+
+Added 9 unchanged selected source/docs files from the same pinned commit. The original LICENSE and CREDITS already included above also apply here. Total selected files: 23. Dependencies and vendor services remain subject to review. Partial archive; not tested or automatically activated.
+
+- `dd9d5102965782db3c6f36a340ef5483c7e3d9ce` skills/sound-design/SKILL.md
+- `026a12ac9b560255e543c891a314945edfddedea` skills/sound-design/references/mix.md
+- `302151adf32af1085a339babb8542086d723d9fb` skills/sound-design/references/music.md
+- `0ad69d54ad4b14690a2791827131109a4fac0b6a` skills/sound-design/references/sfx.md
+- `244adc6c8255f49dc335e39e6fbbb36f4bf06b4c` skills/sound-design/scripts/foley.py
+- `140dd9d8540312d3b7ea9c89c59db948447c0690` skills/sound-design/scripts/cues.schema.md
+- `eddc81efc869834418f8f8e0553b97221fd397aa` skills/sound-design/scripts/lib_audio/__init__.py
+- `f72c6d11521447a9a150209cf63b4ef022a65da6` skills/sound-design/scripts/lib_audio/dsp.py
+- `4f68775d564d797b96181c946f472d742dd9080e` skills/sound-design/scripts/audio_qa.py

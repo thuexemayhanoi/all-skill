@@ -17,3 +17,9 @@
 - Không sao chép weights, ảnh demo, dữ liệu private; chưa cài đặt, audit bảo mật đầy đủ hay kiểm thử runtime.
 - Bổ sung 2 nguồn xác minh metadata; Matrix có 21 repo. Các engine lớn vẫn tham chiếu URL.
 - Tiếp theo CP02: nhóm 08–14 (voice, music, SFX, lip-sync, subtitles). CP03: nhóm 15–20 (editing, styles, QA, optimization, YouTube SEO, agents).
+
+## CP02 — Lô 2/3 (nhóm 08–14)
+- Lưu thêm 54 tệp chọn lọc từ 7 nguồn public (6 nguồn mới được lưu và mở rộng 1 nguồn CP01). Có LICENSE MIT/Apache-2.0 và thông báo liên quan; SHA nguồn và phạm vi lưu tại UPSTREAM.md. So sánh Git blob SHA: 54/54 khớp; đã giữ mode thực thi của script upstream.
+- Tổng CP01+CP02: 95 tệp upstream, 10 repo có bản lưu chọn lọc, 14 nhóm có tài liệu/mã nghiên cứu, Matrix 24 nguồn tham chiếu. Không tải weights, voice samples, model hoặc tài sản riêng; không chạy code/installer, chưa kiểm thử runtime.
+- Rhubarb có license upstream MIT, LICENSE.md chứa các thông báo phụ thuộc; không lưu thư viện bên thứ ba. MeloTTS, Rhubarb và faster-whisper được bổ sung Matrix (faster-whisper chỉ tham chiếu).
+- Tiếp theo CP03: nhóm 15–20 (hậu kỳ, phong cách phim, QA, tối ưu render, SEO YouTube, tác nhân AI). Chỉ sao chép nguồn được cấp phép; phân biệt bản chọn lọc với bộ cài hoàn chỉnh.
