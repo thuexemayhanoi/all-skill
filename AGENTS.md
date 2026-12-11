@@ -10,3 +10,6 @@
 8. Trạng thái: CANDIDATE, METADATA_VERIFIED, AUDIT_PASS, RUNTIME_PASS, BLOCKED, FAIL. PASS runtime cần log, phiên bản, môi trường và QA có thể tái lập; không suy ra từ số sao hay README. Ghi riêng lỗi và bước tiếp theo.
 9. Cập nhật Matrix, README nhóm và CHECKPOINT sau mỗi lô; đọc HEAD mới trước khi commit. Không force push, không ghi đè lịch sử. Báo cáo số đã kiểm tra, đã audit, đã thử, bị chặn riêng.
 10. Với giọng, nhạc, hình ảnh, kiểm quyền của tài sản đầu ra và sự đồng ý khi cần; không giả mạo người thật. Với SEO/xuất bản, tuân thủ điều khoản nền tảng.
+
+## Giai đoạn CP01 trở đi
+Chủ sở hữu đã duyệt sao chép nguồn được phép phân phối, chia 3 lô (01–07, 08–14, 15–20). Điều này thay thế giới hạn chỉ lưu URL ở giai đoạn CP00. Giữ file upstream, LICENSE, NOTICE/CREDITS, provenance SHA và phạm vi; không tự cài, không sao chép weights hoặc dữ liệu private. Phân biệt bản lưu chọn lọc với repo đầy đủ và skill đã cài.

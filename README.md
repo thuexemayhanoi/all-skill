@@ -37,3 +37,7 @@ Thư viện nghiên cứu công nghệ sản xuất phim AI / AI Film Production
 - [CHECKPOINT.md](CHECKPOINT.md): bàn giao tiến độ.
 
 Mục tiêu: thu thập, thẩm định, thử nghiệm từng nhóm; ưu tiên nguồn miễn phí phù hợp thương mại và chạy CPU khi khả thi. Không đồng nhất mã nguồn công khai với mã nguồn có quyền phân phối hoặc model có quyền thương mại.
+
+## CP01 — Lô 1/3
+
+Đã lưu bản chọn lọc 41 tệp từ 4 nguồn có giấy phép MIT/Apache-2.0. Xem [SKILLS_REGISTRY.md](SKILLS_REGISTRY.md) để mở các bản lưu. Đây là kho nghiên cứu, không phải bộ cài hoặc bản runtime đã nghiệm thu. Không chứa weights hay tài sản riêng tư. Lô tiếp theo: nhóm 08–14; lô cuối: 15–20.
