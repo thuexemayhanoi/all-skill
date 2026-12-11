@@ -1,0 +1,23 @@
+# Prevent accidental publication of local secrets or large generated assets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets/
+models/
+weights/
+outputs/
+*.safetensors
+*.ckpt
+*.gguf
+*.pt
+*.pth
+*.mp4
+*.mov
+*.wav
+*.onnx
+.venv/
+node_modules/
+__pycache__/
