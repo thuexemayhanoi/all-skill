@@ -41,3 +41,7 @@ Mục tiêu: thu thập, thẩm định, thử nghiệm từng nhóm; ưu tiên 
 ## CP01 — Lô 1/3
 
 Đã lưu bản chọn lọc 41 tệp từ 4 nguồn có giấy phép MIT/Apache-2.0. Xem [SKILLS_REGISTRY.md](SKILLS_REGISTRY.md) để mở các bản lưu. Đây là kho nghiên cứu, không phải bộ cài hoặc bản runtime đã nghiệm thu. Không chứa weights hay tài sản riêng tư. Lô tiếp theo: nhóm 08–14; lô cuối: 15–20.
+
+## CP02 — Lô 2/3
+
+Đã bổ sung 54 tệp upstream từ 7 nguồn vào nhóm 08–14: VieNeu-TTS, Kokoro, MeloTTS, ACE-Step, sound-design, Rhubarb Lip Sync và whisper.cpp. Tổng cộng 95 tệp nguồn chọn lọc. Xem [SKILLS_REGISTRY.md](SKILLS_REGISTRY.md) và [CHECKPOINT.md](CHECKPOINT.md). Chưa tải model/weights, chưa cài đặt hay kiểm thử. Lô cuối: 15–20.

@@ -24,3 +24,17 @@ Trạng thái CP00: 19 METADATA_VERIFIED; chưa audit đầy đủ và chưa ki�
 | [square-zero-labs/video-prompting-skill](https://github.com/square-zero-labs/video-prompting-skill/tree/79ecf65e696733670850cc3fe15e0c844e47bdeb) | Apache-2.0 | 6 | [Snapshot](06-video-generation/vendor/video-prompting-skill) |
 
 No runtime certification. Original LICENSE and applicable notices are retained. See UPSTREAM.md in each snapshot. Model, asset, vendor and dependency licensing remain separate.
+
+## CP02 — Archived research sources
+
+| Upstream | Code license | Added files | Local path |
+|---|---|---:|---|
+| [pnnbao97/VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS/tree/e5013a1cadc2c754e292edc89bc7da0abfb42c96) | Apache-2.0 | 10 | [Snapshot](08-voice-vietnamese/vendor/VieNeu-TTS) |
+| [hexgrad/kokoro](https://github.com/hexgrad/kokoro/tree/dfb907a02bba8152ca444717ca5d78747ccb4bec) | Apache-2.0 | 7 | [Snapshot](09-voice-english/vendor/kokoro) |
+| [myshell-ai/MeloTTS](https://github.com/myshell-ai/MeloTTS/tree/209145371cff8fc3bd60d7be902ea69cbdb7965a) | MIT | 7 | [Snapshot](10-voice-multilingual/vendor/MeloTTS) |
+| [ACE-Music/ACE-Step](https://github.com/ACE-Music/ACE-Step/tree/1bee4c9f5b43e30995f8d4d33b3919197ce1bd68) | Apache-2.0 | 6 | [Snapshot](11-music/vendor/ACE-Step) |
+| [salomonMuriel/media-production-skills](https://github.com/salomonMuriel/media-production-skills/tree/6ba42845c9d355776fb10091e47ee32e035509fc) | MIT | 9 | [Snapshot](02-screenwriter/vendor/media-production-skills/skills/sound-design) |
+| [DanielSWolf/rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync/tree/9b9573cd21b253c9ba58739bbd1aa0b50b991bff) | MIT + bundled notices | 8 | [Snapshot](13-lip-sync/vendor/rhubarb-lip-sync) |
+| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp/tree/1cffd26ecde93c58913779ba22f66c90afc60ebd) | MIT | 7 | [Snapshot](14-subtitles/vendor/whisper.cpp) |
+
+Selected sources only; no executable workflow or runtime certification. Separate model, voice, asset, vendor and dependency terms must be reviewed. Original LICENSE/NOTICE/CREDITS and provenance are retained.
